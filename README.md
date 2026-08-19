@@ -43,12 +43,6 @@ Clone the repository:
 git clone https://github.com/blalmansour/basketball_point_counter.git
 ```
 
-Navigate to the project directory:
-
-```bash
-cd basketball_point_counter
-```
-
 Install the dependencies:
 
 ```bash
